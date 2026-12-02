@@ -38,6 +38,7 @@ Organizations performing, funding or evaluating research
 * CaixaResearch Institute (Spain)
 * California Digital Library - CDL (United States of America)
 * Centre de Recerca Ecològica i Aplicacions Forestals - CREAF (Spain)
+* Centre for Research Studies - CFA (Denmark)
 * Centres de Recerca de Catalunya - I-CERCA (Spain)
 * Charles University (Czech Republic)
 * Coimbra Group (international)

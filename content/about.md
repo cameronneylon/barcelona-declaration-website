@@ -20,7 +20,7 @@ The Barcelona Declaration was launched on April 16, 2024.
 
 </p>
 <p>
-<h3>Organization and Support</h3>
+<h3><a name="organization-and-support">Organization and Support</a></h3>
 In January 2025, CWTS, Crossref and SIRIS Foundation signed an <a href="https://doi.org/10.5281/zenodo.14831723">MOU</a> to provide financial support to the Barcelona Declaration organization for 3 years.
 <p></p>
 <p></p>

@@ -1,13 +1,13 @@
 +++ 
 title = "Beyond 2027: shaping the next chapter of the Barcelona Declaration"
-date = 2026-12-10T12:00:00+01:00 
+date = 2026-12-09T12:00:00+01:00 
 summary = "Reflections from the 2026 Berlin Conference will inform a community consultation, an assessment of the Declaration’s achievements and the exploration of future options."
 comments = false 
 aliases = ["/20261210_bd_beyond_2027_taskforce"]
 
 +++
 
-December 11, 2026
+December 10, 2026
 
 {{< rawhtml >}}
 <hr class="small">

@@ -77,6 +77,7 @@ Organizations performing, funding or evaluating research
 * Charles University
 
 **Denmark**
+* Centre for Research Studies - CFA
 * National Open Research Analytics, Technical University of Denmark
 
 **Ecuador**

@@ -66,7 +66,9 @@ Participants highlighted the need for stronger organizational capacity to use op
 Building on the needs of the community, the Barcelona Declaration Steering Group is establishing a **Barcelona Declaration Beyond 2027 Task force**. Its role will be to coordinate work in three areas:  
 
 - Consultation with signatories and supporters to develop a systematic understanding of current community needs and priorities (**until Mar 2027**)  
+
 - Assessment of the achievements of the Barcelona Declaration so far (**until Mar 2027**)  
+
 - Exploration of different strategic options based on outcomes of the consultation and the assessment (**Apr-May 2027**)  
 
 The Task force is expected to report to the Steering Group and to the wider Barcelona Declaration community.  

@@ -11,9 +11,9 @@ comments = false
 </br>
 {{< /rawhtml >}}
 
-* Thank you to everyone who attended the 2026 Conference of the Barcelona Declaratoon in Berlin! [read more](/conference_2026_berlin/) 
+* Help shape what comes next for the Barcelona Declaration - Expression of interest for special tqsk force open until Dec 31 2026 [read more](/20261210_bd_beyond_2027_taskforce)
 
-* New Barcelona Declaration report, Open Scholarly Metadata Across Publication Formats: A Literature Review [read more](/20261110_literature_review_open_scholarly_metadata_across_publication_formats/)
+* Thank you to everyone who attended the 2026 Conference of the Barcelona Declaratoon in Berlin! [read more](/conference_2026_berlin/) 
 
 * Barcelona Declaration and COAR launch joint survey on repository metadata practices  [read more](/20261103_joint_bd_coar_survey_on_repository_metadata_practices/)
 

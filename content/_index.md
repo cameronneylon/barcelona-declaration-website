@@ -11,7 +11,7 @@ comments = false
 </br>
 {{< /rawhtml >}}
 
-* Help shape what comes next for the Barcelona Declaration - Expression of interest for special tqsk force open until Dec 31 2026 [read more](/20261210_bd_beyond_2027_taskforce)
+* Help shape what comes next for the Barcelona Declaration - Invitation to join the Beyond 2027 Task force [read more](/20261210_bd_beyond_2027_taskforce)
 
 * Thank you to everyone who attended the 2026 Conference of the Barcelona Declaratoon in Berlin! [read more](/conference_2026_berlin/) 
 

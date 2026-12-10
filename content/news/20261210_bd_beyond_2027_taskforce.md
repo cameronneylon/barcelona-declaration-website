@@ -28,7 +28,7 @@ Since its launch, the Declaration has been shaped by the shared expertise, exper
 
 ### From reflection to priorities
 
-At the [Berlin conference](https://barcelona-declaration.org/conference_2026_berlin/), which was attended in person and online by 337 participants from 38 countries , time was set aside for conversation and peer learning through the conference’s mutual learning sessions. Participants shared their experiences and perspectives on what is still needed within their organisations, across the research system and from the Barcelona Declaration (Figure 1). 
+At the [Berlin conference](https://barcelona-declaration.org/conference_2026_berlin/), which was attended in person and online by 337 participants from 38 countries , time was set aside for conversation and peer learning through the conference’s mutual learning sessions. Participants shared their experiences and perspectives on what is still needed within their organizations, across the research system and from the Barcelona Declaration (Figure 1). 
 
 There was a shared feeling that significant progress is being made. While everyone might wish to move faster, we can see that research information is growing in volume, quality and inclusiveness, and is increasingly being used in systems and analyses to inform decisions. At the same time, more work still needs to be done.
 
@@ -44,7 +44,7 @@ Participants highlighted the need for stronger organizational capacity to use op
         <td style="width:100%">
             <a href="/images/bd_berlin_2026_mutual_learning_sessions.png" target="_blank">
             <picture>
-            <img src = "/images/bd_berlin_2026_mutual_learning_sessions.png" alt = "Graphical reproduction of post-it wall at the Berlin conference, showing conference participants’ reflections on what is needed from their organisations, the research system and the Barcelona Declaration.">
+            <img src = "/images/bd_berlin_2026_mutual_learning_sessions.png" alt = "Graphical reproduction of post-it wall at the Berlin conference, showing conference participants’ reflections on what is needed from their organizations, the research system and the Barcelona Declaration.">
             </picture>
              </a>
         </td>
@@ -54,7 +54,7 @@ Participants highlighted the need for stronger organizational capacity to use op
 </table>
 {{< /rawhtml >}}
 
-*Figure 1. Conference participants’ reflections on what is needed from their organisations, the research system and the Barcelona Declaration. Click the image to enlarge.*
+*Figure 1. Conference participants’ reflections on what is needed from their organizations, the research system and the Barcelona Declaration. Click the image to enlarge.*
 
 {{< rawhtml >}}
 </br>

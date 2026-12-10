@@ -90,6 +90,11 @@ To express your interest in joining the Task force, please email contact@barcelo
 
 **There is more work to be done… much of it will be better done together.**
 
+{{< rawhtml >}}
+</br>
+<hr class="small">
+{{< /rawhtml >}}
 
+see also '[Barcelona Declaration: beyond 2027](https://doi.org/10.5281/zenodo.25039969)' (slides) - presentation at the Berlin Conference
 
 
